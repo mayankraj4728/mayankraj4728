@@ -1,19 +1,16 @@
 <!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0E4429,100:2EA043&height=230&section=header&text=Mayank%20Raj&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Backend%20Engineer%20%E2%80%A2%20AI%2FML%20%E2%80%A2%20Kaggle%20Expert&descSize=18&descAlignY=58" alt="Mayank Raj"/>
-</p>
-
-<p align="center">
   <a href="https://github.com/mayankraj4728">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3FB950&center=true&vCenter=true&width=720&lines=Engineering+Student+%40+Scaler+School+of+Technology;Backend+Developer+%7C+Java+%E2%80%A2+Spring+Boot;AI%2FML+Enthusiast+%7C+Kaggle+Expert;%F0%9F%A5%88+Silver+Medal+%E2%80%94+ARC-AGI-2+(159+%2F+3%2C543);%F0%9F%A5%89+Bronze+Medal+%E2%80%94+RSNA+Knee+(601+%2F+6%2C299)" alt="Typing SVG"/>
+    <img src="./assets/header.svg" width="100%" alt="Mayank Raj — Backend Engineer · AI/ML · Kaggle Expert"/>
   </a>
 </p>
 
 <p align="center">
-  <a href="https://www.kaggle.com/mayankraaz"><img src="https://img.shields.io/badge/Kaggle-Competitions%20Expert-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle Competitions Expert"/></a>
-  <a href="https://www.kaggle.com/mayankraaz"><img src="https://img.shields.io/badge/Kaggle-Notebooks%20Expert-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle Notebooks Expert"/></a>
-  <a href="https://www.linkedin.com/in/mayank-raj-567b32342/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <img src="https://komarev.com/ghpvc/?username=mayankraj4728&style=flat-square&color=2EA043&label=Profile+Views" alt="Profile views"/>
+  <a href="https://www.linkedin.com/in/mayank-raj-567b32342/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.kaggle.com/mayankraaz"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle"/></a>
+  <a href="mailto:mayankraj4728@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://gitread.mayankraj.site"><img src="https://img.shields.io/badge/GitRead-Live-2EA043?style=flat-square&logo=vercel&logoColor=white" alt="GitRead"/></a>
+  <img src="https://komarev.com/ghpvc/?username=mayankraj4728&style=flat-square&color=2EA043&label=views" alt="Profile views"/>
 </p>
 
 ---
@@ -230,7 +227,7 @@ Global Rank **601 / 6,299**<br/>
 ## 📈 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mayankraj4728&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=3FB950&icon_color=3FB950&rank_icon=github" alt="GitHub Stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mayankraj4728&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=3FB950&icon_color=3FB950&rank_icon=github" alt="GitHub Stats"/>
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mayankraj4728&layout=compact&langs_count=8&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=3FB950" alt="Top Languages"/>
 </p>
 
@@ -246,7 +243,7 @@ Global Rank **601 / 6,299**<br/>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mayankraj4728/mayankraj4728/output/github-snake-dark.svg"/>
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mayankraj4728/mayankraj4728/output/github-snake.svg"/>
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/mayankraj4728/mayankraj4728/output/github-snake-dark.svg"/>
+    <img width="100%" alt="Contribution snake" src="https://raw.githubusercontent.com/mayankraj4728/mayankraj4728/output/github-snake-dark.svg"/>
   </picture>
 </p>
 
@@ -287,18 +284,7 @@ Global Rank **601 / 6,299**<br/>
 
 ---
 
-<!-- ═══════════════════════════ QUOTE ═══════════════════════════ -->
-## 💡 Engineering Philosophy
-
+<!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
 <p align="center">
-  <i>"Simplicity is prerequisite for reliability."</i><br/>
-  <b>— Edsger W. Dijkstra</b>
-</p>
-
-<p align="center">
-  <i>Build it simple, measure it honestly, then make it fast.</i>
-</p>
-
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2EA043,50:0E4429,100:0D1117&height=120&section=footer" alt="footer"/>
+  <img src="./assets/footer.svg" width="100%" alt="&quot;Simplicity is prerequisite for reliability.&quot; — Edsger W. Dijkstra"/>
 </p>

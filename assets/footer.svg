@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Engineering philosophy</title>
+  <desc id="desc">"Simplicity is prerequisite for reliability." Edsger W. Dijkstra. Build it simple, measure it honestly, then make it fast. Thanks for visiting.</desc>
+  <defs>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+      .serif { font-family: Georgia, 'Iowan Old Style', 'Times New Roman', serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+      @keyframes drift1 { 0% { transform: translate(0px, 0px); } 100% { transform: translate(120px, 20px); } }
+      @keyframes drift2 { 0% { transform: translate(0px, 0px); } 100% { transform: translate(-120px, -20px); } }
+      @keyframes rise { 0% { opacity: 0; transform: translateY(12px); } 100% { opacity: 1; transform: translateY(0); } }
+      @keyframes sweep { 0% { transform: translateX(-420px); } 100% { transform: translateX(1200px); } }
+      .o1 { animation: drift1 16s ease-in-out infinite alternate; }
+      .o2 { animation: drift2 19s ease-in-out infinite alternate; }
+      .r1 { animation: rise .9s ease-out .1s both; }
+      .r2 { animation: rise .9s ease-out .5s both; }
+      .r3 { animation: rise .9s ease-out .9s both; }
+      .r4 { animation: rise .9s ease-out 1.3s both; }
+      .sweep { animation: sweep 6s ease-in-out infinite; }
+    </style>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1120"/><stop offset="1" stop-color="#06180f"/>
+    </linearGradient>
+    <radialGradient id="gGreen"><stop offset="0" stop-color="#2ea043" stop-opacity=".45"/><stop offset="1" stop-color="#2ea043" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gPurple"><stop offset="0" stop-color="#8957e5" stop-opacity=".38"/><stop offset="1" stop-color="#8957e5" stop-opacity="0"/></radialGradient>
+    <linearGradient id="border" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2ea043"/><stop offset=".5" stop-color="#20beff"/><stop offset="1" stop-color="#8957e5"/>
+    </linearGradient>
+    <linearGradient id="quoteMark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3fb950"/><stop offset="1" stop-color="#20beff"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/><stop offset=".5" stop-color="#7ee787" stop-opacity=".9"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity=".06"/>
+    </pattern>
+    <clipPath id="card"><rect x="10" y="10" width="1180" height="280" rx="28"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <rect width="1200" height="300" fill="url(#dots)"/>
+    <g class="o1"><circle cx="160" cy="260" r="300" fill="url(#gGreen)"/></g>
+    <g class="o2"><circle cx="1060" cy="40" r="300" fill="url(#gPurple)"/></g>
+    <!-- light sweep along the bottom edge -->
+    <rect class="sweep" x="0" y="288" width="420" height="2" fill="url(#shine)"/>
+  </g>
+  <rect x="10.75" y="10.75" width="1178.5" height="278.5" rx="27.5" fill="none" stroke="url(#border)" stroke-opacity=".55" stroke-width="1.5"/>
+
+  <g class="r1">
+    <text x="600" y="102" text-anchor="middle" class="serif" font-size="96" font-weight="700" fill="url(#quoteMark)">“</text>
+  </g>
+
+  <g class="r2">
+    <text x="600" y="132" text-anchor="middle" class="serif" font-size="36" font-style="italic" fill="#f0f6fc">Simplicity is prerequisite for reliability.</text>
+  </g>
+
+  <g class="r3">
+    <line x1="446" y1="168" x2="482" y2="168" stroke="#3fb950" stroke-width="2"/>
+    <text x="600" y="174" text-anchor="middle" class="sans" font-size="17" font-weight="600" letter-spacing="1.5" fill="#8b949e">EDSGER W. DIJKSTRA</text>
+    <line x1="718" y1="168" x2="754" y2="168" stroke="#3fb950" stroke-width="2"/>
+  </g>
+
+  <g class="r4 mono" font-size="15" text-anchor="middle">
+    <text x="600" y="226" fill="#7ee787">build it simple <tspan fill="#484f58">·</tspan> measure it honestly <tspan fill="#484f58">·</tspan> then make it fast</text>
+    <text x="600" y="256" fill="#6e7681">thanks for stopping by, let's build something great</text>
+  </g>
+</svg>
